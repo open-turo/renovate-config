@@ -80,6 +80,27 @@
       "description": "Add specific labels for patch dependency updates",
       "matchUpdateTypes": ["patch"],
       "addLabels": ["dependency-patch"]
+    },
+    {
+      "description": "Freeze Terraform provider and module updates.",
+      "matchDatasources": ["terraform-provider", "terraform-module"],
+      "enabled": false
+    },
+    {
+      "description": "Freeze Terraform CLI version updates.",
+      "matchManagers": ["terraform-version"],
+      "enabled": false
+    },
+    {
+      "description": "Freeze Terraform CLI updates from other managers.",
+      "matchDepNames": ["hashicorp/terraform"],
+      "enabled": false
+    },
+    {
+      "description": "Freeze hashicorp/* GitHub Actions updates.",
+      "matchManagers": ["github-actions"],
+      "matchDepNames": ["hashicorp/**"],
+      "enabled": false
     }
   ],
   "reviewersFromCodeOwners": true,
