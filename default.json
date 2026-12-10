@@ -103,10 +103,10 @@
       "enabled": false
     },
     {
-      "description": "Keep major-only references to this preset (e.g. #v1) floating instead of pinning them to a full version.",
+      "description": "Keep major-only references to this preset (e.g. #v1) floating: only propose new major-only refs (e.g. #v2) instead of pinning them to a full version.",
       "matchDepNames": ["open-turo/renovate-config"],
       "matchCurrentValue": "/^v?\\d+$/",
-      "enabled": false
+      "allowedVersions": "/^v?\\d+$/"
     }
   ],
   "reviewersFromCodeOwners": true,
