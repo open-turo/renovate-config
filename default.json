@@ -101,6 +101,12 @@
       "matchManagers": ["github-actions"],
       "matchDepNames": ["hashicorp/**"],
       "enabled": false
+    },
+    {
+      "description": "Keep major-only references to this preset (e.g. #v1) floating instead of pinning them to a full version.",
+      "matchDepNames": ["open-turo/renovate-config"],
+      "matchCurrentValue": "/^v?\\d+$/",
+      "enabled": false
     }
   ],
   "reviewersFromCodeOwners": true,
