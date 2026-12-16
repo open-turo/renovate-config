@@ -82,8 +82,9 @@
       "addLabels": ["dependency-patch"]
     },
     {
-      "description": "Freeze Terraform provider and module updates.",
+      "description": "Freeze Terraform provider and module updates, except Turo's internal registry.",
       "matchDatasources": ["terraform-provider", "terraform-module"],
+      "matchPackageNames": ["!turo/*", "!app.terraform.io/turo/**"],
       "enabled": false
     },
     {
